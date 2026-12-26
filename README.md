@@ -2,8 +2,6 @@
 
 A beginner-friendly Python firewall for LLM applications built around the principle **"sandbox the effects, not the prompt."** Instead of relying solely on detecting suspicious wording, it separates trusted and untrusted context, inspects outgoing text and tool arguments for disguised secrets, and enforces host-side authorization before any tool call runs.
 
-This project is a simplified educational build inspired by the `not_sandboxed` architecture in [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/beginner/prompt-injection-firewall), extended with a heuristic input guard and a dependency-free local web dashboard.
-
 ## Features
 
 * **Separated Trust Context (`firewall/context.py`)** — Keeps `system_prompts`, `user_messages`, and `untrusted_data` separate using immutable dataclasses so system rules aren't mixed with outside text.
